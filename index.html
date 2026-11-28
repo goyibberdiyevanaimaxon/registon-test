@@ -88,7 +88,7 @@ footer a.btn{box-shadow:none}footer .li{background:#0A66C2;color:#fff}footer .tg
 <h2 class="rv">Orzuingga <span style="color:var(--o2)">bugun</span> yoʻl och!</h2>
 <p class="rv" style="opacity:.8">Registon oʻquv markazi — bilimga ketadigan eng qisqa yoʻl.</p>
 <div style="font-weight:900;margin-top:22px" class="rv">Murojaatlar</div>
-<div class="fb rv"><a class="btn" href="tel:+998906975205">📞 90-697-52-05</a>
+<div class="fb"><a class="btn" href="tel:+998906975205">📞 90-697-52-05</a>
 <a class="btn tg" href="https://t.me/Goyibberdiyeva" target="_blank" rel="noopener">Telegram</a>
 <a class="btn li" href="https://www.linkedin.com/company/registanlc/" target="_blank" rel="noopener">LinkedIn</a></div>
 </div></footer>
@@ -155,7 +155,7 @@ function boom(){for(var i=0;i<34;i++){var e=document.createElement("span");e.cla
 function pick(i){sj=i;$("res").classList.add("hide");$("test").classList.add("hide");if(U){begin();return}$("cs").textContent=S[i][0];$("reg").classList.remove("hide");[].forEach.call($("reg").querySelectorAll(".rv"),function(x){x.classList.add("in")});$("reg").scrollTop=0}
 function begin(){Q=S[sj][1].map(function(q){return{s:S[sj][0],q:q[0],o:q[1],a:q[2]}});A=[];cur=0;$("test").classList.remove("hide");show();$("test").scrollTop=0}
 document.addEventListener("click",function(ev){var e=ev.target.closest&&ev.target.closest("[data-s]");if(e)pick(+e.dataset.s)});function closeAll(){["reg","test","res"].forEach(function(i){$(i).classList.add("hide")})}
-var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.2,rootMargin:"0px 0px -8% 0px"});
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.1});
 document.querySelectorAll(".g").forEach(function(g){[].forEach.call(g.children,function(c,i){c.style.setProperty("--d",i*.35+"s")})});function watch(){document.querySelectorAll(".rv:not(.in)").forEach(function(e){io.observe(e)})}watch();
 function send(t){if(!ENDPOINT)return;try{fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text:t})}).catch(function(){})}catch(e){}}
 $("f").onsubmit=function(e){e.preventDefault();var n=$("nm").value.trim(),p=$("ph").value.replace(/\D/g,""),m=$("em").value.trim();
